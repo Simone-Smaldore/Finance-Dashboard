@@ -20,6 +20,5 @@ from django.urls import include, path
 
 urlpatterns = [
     path("home/", include("home.urls")),
-    path("poll/", include("poll.urls")),
     path("admin/", admin.site.urls),
 ]
